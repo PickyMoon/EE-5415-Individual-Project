@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">FocusLock</string>
+    <string name="accessibility_desc">Used to detect app switching during Focus Mode and pull back when needed.</string>
+
+    <string name="start_focus">Start Focus</string>
+    <string name="manage_whitelist">Manage Whitelist</string>
+    <string name="permission_check">Permission Check</string>
+    <string name="view_report">View Report</string>
+
+    <string name="focus_mode">Focus Mode</string>
+    <string name="pause">Pause</string>
+    <string name="resume">Resume</string>
+    <string name="end_long_press">press to End</string>
+    <string name="allowance">Allowance</string>
+
+    <string name="notif_channel_name">FocusLock</string>
+    <string name="notif_channel_desc">Focus session timer</string>
+</resources>

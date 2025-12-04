@@ -1,0 +1,7 @@
+<resources>
+    <string-array name="default_allow_minutes">
+        <item>5</item>
+        <item>10</item>
+        <item>15</item>
+    </string-array>
+</resources>

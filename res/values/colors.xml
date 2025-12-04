@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Light green palette -->
+    <color name="green_primary">#22C55E</color>
+    <color name="green_primary_container">#DDFBE8</color>
+    <color name="green_secondary">#10B981</color>
+    <color name="green_secondary_container">#CFFAEA</color>
+
+    <!-- Surfaces -->
+    <color name="bg_mint">#ECFDF3</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="surface_card_alt">#F7FFFB</color>
+    <color name="divider_soft">#D9EEE2</color>
+
+    <!-- Text -->
+    <color name="text_main">#0F172A</color>
+    <color name="text_sub">#475569</color>
+    <color name="text_hint">#64748B</color>
+
+    <!-- Buttons -->
+    <color name="btn_pause_gray">#E5E7EB</color>
+    <color name="btn_pause_text">#111827</color>
+    <color name="btn_end_red">#EF4444</color>
+    <color name="btn_on_red">#FFFFFF</color>
+
+    <!-- Focus screen background -->
+    <color name="focus_bg">#EAFBF2</color>
+</resources>

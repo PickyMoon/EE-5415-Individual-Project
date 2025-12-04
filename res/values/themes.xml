@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.FocusLock" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Brand -->
+        <item name="colorPrimary">@color/green_primary</item>
+        <item name="colorOnPrimary">@color/btn_on_red</item>
+        <item name="colorPrimaryContainer">@color/green_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/text_main</item>
+
+        <item name="colorSecondary">@color/green_secondary</item>
+        <item name="colorSecondaryContainer">@color/green_secondary_container</item>
+
+        <!-- Surfaces -->
+        <item name="colorSurface">@color/bg_mint</item>
+        <item name="colorOnSurface">@color/text_main</item>
+
+        <!-- Optional: status/navigation bar -->
+        <item name="android:statusBarColor">@color/bg_mint</item>
+        <item name="android:navigationBarColor">@color/bg_mint</item>
+    </style>
+</resources>
